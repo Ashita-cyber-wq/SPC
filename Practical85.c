@@ -1,57 +1,40 @@
-/*You are given an integer N. Write a C program that prints a sequence from 1 to N using the post-increment operator (i++).
+/*
+Write a function oddEven(int n) to check the number is even or odd.
 
-The sequence must be generated inside a separate function named printSequence().
+         void oddEven( int n );
 
-After printing the sequence, print the final value of the counter.
+oddEven(int n) will receive an integer n (where n >=0) as input and print odd or even depending on the number.
 
+Input Format
 
+First line contains an integer.
+Output Format
 
-Constraints
-1 ≤ N ≤ 1000
-Use a for loop.
-The sequence must be generated using i++.
-Implement the sequence generation inside a function.
-Do not use i = i + 1 or i += 1.
-Sample Input Format
-N
-
-Sample Output Format
-Sequence: 1 2 3 ... N
-Final Counter: N+1
-
+Print odd or even depending on the number.
 Sample Input
-5
 
+4
 Sample Output
-Sequence: 1 2 3 4 5
-Final Counter: 6*/
 
-/*#include <stdio.h>
+even
+*/
+
+/*
+#include <stdio.h>
+
+void oddEven(int n) {
+    if (n % 2 == 0) {
+        printf("even\n");
+    } else {
+        printf("odd\n");
+    }
+}
 
 int main() {
-    int x, res;
-
-    if (scanf("%d", &x) != 1) {
-        return 1;
+    int n;
+    if (scanf("%d", &n) == 1) {
+        oddEven(n);
     }
-
-    printf("Initial x: %d\n", x);
-
-   
-    res = x++;
-    printf("After res = x++ -> res: %d, x: %d\n", res, x);
-
-    
-    res = ++x;
-    printf("After res = ++x -> res: %d, x: %d\n", res, x);
-
-  
-    res = x--;
-    printf("After res = x-- -> res: %d, x: %d\n", res, x);
-
-  
-    res = --x;
-    printf("After res = --x -> res: %d, x: %d\n", res, x);
-
     return 0;
-}*/
+}
+*/
