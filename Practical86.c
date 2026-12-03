@@ -1,26 +1,33 @@
 /*
-Write a C program that reads the principal amount (as an integer), rate of interest, and time period (both as floats) from the user.
-  Compute the compound interest and display the result
-rounded to 2 decimal places. Ensure the integer principal is correctly type-cast 
-  to a float before calculation, and use appropriate format specifiers for output.
-  */
+Write two functions getDiameter() and getArea() to calculate the diameter and area of a circle.
 
-/*#include <stdio.h>
-#include <math.h>
+Write a program to input the radius of a circle from the user and find and display the diameter and area using these functions.
 
-int main() {
-    int principal;
-    float rate, time;
+Note: Complete the given functions only. The rest of the code is already provided by the compiler.
 
-    if (scanf("%d %f %f", &principal, &rate, &time) != 3) {
-        return 1;
-    }
+Hint: Take the value of π (pi) as 3.1416.
 
-    float p_float = (float)principal;
-    float amount = p_float * powf(1.0f + rate / 100.0f, time);
-    float compound_interest = amount - p_float;
+Input Format
 
-    printf("%.2f\n", compound_interest);
+First line  contains an integer denoting the radius of the circle.
+Output Format
 
-    return 0;
-}*/
+Print the diameter of circle in 1st line and area of circle in 2nd line
+Sample Input
+
+10
+Sample Output
+
+20
+314.16
+*/
+
+/*
+float getDiameter(float n) {
+    return 2.0f * n;
+}
+
+float getArea(float n) {
+    return 3.1416f * n * n;
+}
+*/
