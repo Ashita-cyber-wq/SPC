@@ -1,23 +1,36 @@
-/*Write a C program that takes two integers as input and swaps their values using a third (temporary) variable. Print the values before and after swapping.
-  */
+/*
+Write a function factorial ( int n ) to calculate the factorial of a number.
 
-/*#include <stdio.h>
+          void factorial ( int n );
 
-int main() {
-    int a, b, temp;
+factorial ( int n ) will receive an integer n (where n >=0) as input and print the factorial of n.
 
-    if (scanf("%d %d", &a, &b) != 2) {
-        return 1;
+Sample Input
+
+4
+Sample Output
+
+24
+*/
+
+/*
+#include <stdio.h>
+
+void factorial(int n) {
+    unsigned long long fact = 1;
+
+    for (int i = 2; i <= n; i++) {
+        fact *= i;
     }
 
-  
-    printf("Before swapping: a = %d, b = %d\n", a, b);
+    printf("%llu\n", fact);
+}
 
-    a = b;
-    b = temp;
-
-
-    printf("After swapping: a = %d, b = %d\n", a, b);
-
+int main() {
+    int n;
+    if (scanf("%d", &n) == 1) {
+        factorial(n);
+    }
     return 0;
 }*/
+
