@@ -19,7 +19,7 @@ Sample Output
 3
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int N;
@@ -38,4 +38,4 @@ int main() {
 
     printf("%d\n", passCount);
     return 0;
-}*/
+}
