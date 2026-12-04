@@ -48,7 +48,7 @@ Explanation:
 
 Attempt 1: 1234 is wrong, so the loop continues. Attempt 2: 4321 matches, so the loop stops and access is granted in 2 attempts.
   */
-/*
+
 #include <stdio.h>
 
 int main()
@@ -69,4 +69,4 @@ int p,pin,attempts=0;
 }
    
     return 0;
-}*/
+}
