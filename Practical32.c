@@ -17,7 +17,6 @@ Sample Output
 Total pairs: 2
   */
 
-/*
 #include <stdio.h>
 isPrime(int n)
 {
@@ -49,4 +48,4 @@ int main()
       printf("Total pairs: %d",count);
     return 0;
 }
-*/
+
