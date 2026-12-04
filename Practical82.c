@@ -19,7 +19,7 @@ Sample Output
 30
   */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int N;
@@ -55,4 +55,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
