@@ -21,7 +21,7 @@ Sample Output 2
 
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int a, b, c;
@@ -37,4 +37,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
