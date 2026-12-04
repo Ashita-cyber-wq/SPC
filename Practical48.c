@@ -27,7 +27,7 @@ Sample Output 2
 
 Special character*/
 
-/*
+
 #include <stdio.h>
 
 int main() {
@@ -47,4 +47,4 @@ int main() {
 
     return 0;
 }
-*/
+
