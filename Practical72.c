@@ -18,7 +18,7 @@ Sample Output
 10
 */
 
-/*
+
 #include <stdio.h>
 
 int main() {
@@ -31,4 +31,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
