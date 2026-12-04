@@ -24,7 +24,7 @@ Sample Output 2
 
 No Profit No Loss*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int cp, sp;
@@ -40,4 +40,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
