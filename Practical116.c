@@ -1,5 +1,5 @@
 /*Experiment with auto, static, register, and extern variables.*/
-/*
+
 #include <stdio.h>
 
 int globalVar = 100;
@@ -21,4 +21,4 @@ int main() {
     demo();
 
     return 0;
-}*/
+}
