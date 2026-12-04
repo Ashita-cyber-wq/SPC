@@ -21,7 +21,7 @@ Sample Output
 34
 Explanation: The largest element is 35 and the next largest distinct element is 34.*/
 
-/*
+
 #include <stdio.h>
 #include<limits.h>
 
@@ -53,4 +53,4 @@ printf("-1");
    
     return 0;
 }
-*/
+
