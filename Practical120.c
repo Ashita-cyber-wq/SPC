@@ -1,5 +1,5 @@
 /*Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strupr etc.*/
-/*#include <stdio.h>
+#include <stdio.h>
 #include <string.h>
 
 int main() {
@@ -18,4 +18,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
