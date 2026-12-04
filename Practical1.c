@@ -34,7 +34,7 @@ Output:
 23
 456
   */
-/*
+
 #include <stdio.h>
 
 int main()
@@ -52,4 +52,3 @@ int n;
   
     return 0;
 }
-*/
