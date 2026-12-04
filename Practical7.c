@@ -42,7 +42,7 @@ Explanation:
 
 153 has 3 digits. 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153, which equals the number, so it is an Armstrong number.
   */
-/*
+
 #include <stdio.h>
 
 int main()
@@ -74,4 +74,4 @@ int main()
     }
    
     return 0;
-}*/
+}
