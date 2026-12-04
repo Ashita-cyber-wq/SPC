@@ -14,7 +14,7 @@ Sample Output
 Odd
 Explanation: 7 in binary is 0111. The last bit (LSB) is 1, so 7 & 1 = 1 and the number is odd. An even number always has 0 as its last bit.*/
 
-/*
+
 #include <stdio.h>
 
 int main()
@@ -30,4 +30,4 @@ int main()
         printf("Odd\n");
     }
     return 0;
-}*/
+}
