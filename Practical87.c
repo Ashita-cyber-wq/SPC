@@ -19,7 +19,7 @@ Sample Output
 64
 */
 
-/*
+
 #include <stdio.h>
 
 void cube(int n) {
@@ -33,4 +33,4 @@ int main() {
         cube(n);
     }
     return 0;
-}*/
+}
