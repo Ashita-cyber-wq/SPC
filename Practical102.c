@@ -1,5 +1,5 @@
 /*Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int a = 10, b = 5, c;
@@ -20,4 +20,4 @@ int main() {
     printf("Bitwise OR: %d\n", a | b);
 
     return 0;
-}*/
+}
