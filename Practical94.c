@@ -1,21 +1,17 @@
-/*int prime(int n) {
-    if (n <= 1) {
-        return 0;
-    }
-    for (int i = 2; i * i <= n; i++) {
-        if (n % i == 0) {
-            return 0;
-        }
-    }
-    return 1;
-}
-*/
+/*write a function that accepts four integers and returns the largest one.*/
+include <stdio.h>
 
-/*
-void printOdds(int a, int b) {
-    for (int i = a; i <= b; i++) {
-        if (i % 2 != 0) {
-            printf("%d ", i);
-        }
-    }
+int max_of_four(int a, int b, int c, int d) {
+    int max = a;
+    if (b > max) max = b;
+    if (c > max) max = c;
+    if (d > max) max = d;
+    return max;
+}
+
+int main() {
+    int a = 3, b = 4, c = 6, d = 5;
+    int ans = max_of_four(a, b, c, d);
+    printf("Maximum number is: %d\n", ans);
+    return 0;
 }
