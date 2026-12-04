@@ -70,7 +70,7 @@ Qualified
 
 Boundary cases: Exactly 90 minutes, exactly 120 minutes, and exactly 2 penalties.c*/
 
-/*
+
 #include <stdio.h>
 int main()
 {
@@ -109,4 +109,4 @@ int main()
     }
   
     return 0;
-}*/
+}
