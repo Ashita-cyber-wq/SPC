@@ -27,7 +27,7 @@ Sample Output 2
 
 120*/
 
-/*
+
 #include <stdio.h>
 
 int formNumber(int n) {
@@ -53,4 +53,4 @@ int main() {
 
     return 0;
 }
-*/
+
