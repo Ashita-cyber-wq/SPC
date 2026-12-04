@@ -1,6 +1,6 @@
 /* Write program to Display Prime Numbers Between Intervals Using Function.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int isPrime(int n) {
     if (n <= 1) return 0;
@@ -18,4 +18,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
