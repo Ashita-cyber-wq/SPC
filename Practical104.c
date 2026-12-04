@@ -1,6 +1,6 @@
 /*Write a program to evaluate each of the following equations. (i) V = u + at (ii) S = ut+1/2at2 (iii) T=2π√l/b+9c (iv) H=√b2+p2
   */
-/*
+
 #include <stdio.h>
 #include <math.h>
 
@@ -21,4 +21,4 @@ int main() {
     printf("H = %.2f\n", H);
 
     return 0;
-}*/
+}
