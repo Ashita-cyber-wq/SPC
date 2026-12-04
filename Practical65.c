@@ -46,29 +46,29 @@ Explanation:
 
 -7 has its sign bit set and 12 does not, so their XOR has the sign bit set and is negative, which means Opposite Signs. The three XOR steps then swap the values, so a = 12 and b = -7.*/
 
-/*
+
 #include <stdio.h>
-/* Include other headers as needed */
+
 int main()
 {
     long long a, b;
-    // Read input from STDIN
+   
     if (scanf("%lld %lld", &a, &b) != 2) {
         return 0;
     }
-    // Check if numbers have opposite signs using XOR bitwise operator
+   
     if ((a ^ b) < 0) {
         printf("Opposite Signs\n");
     } else {
         printf("Same Signs\n");
     }
-    // Swap using XOR
+  
     a = a ^ b;
     b = a ^ b;
     a = a ^ b;
-    // Print the swapped values
+   
     printf("After Swap: a = %lld, b = %lld\n", a, b);
-    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
+   
     return 0;
 }
-*/
+
