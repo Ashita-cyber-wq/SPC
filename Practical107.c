@@ -1,5 +1,5 @@
 /* Create a program to check a number is Armstrong or not using for loop.*/
-/*
+
 #include <stdio.h>
 
 int main() {
@@ -19,4 +19,4 @@ int main() {
     else printf("Not Armstrong\n");
 
     return 0;
-}*/
+}
