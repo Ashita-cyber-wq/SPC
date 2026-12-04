@@ -18,7 +18,7 @@ Sample Output:
 2 3 5 7
   */
 
-/*
+
 void printPrimes(int a, int b) {
     int found = 0;
 
@@ -44,4 +44,4 @@ void printPrimes(int a, int b) {
     if (!found) {
         printf("-1");
     }
-}*/
+}
