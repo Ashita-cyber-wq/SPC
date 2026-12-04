@@ -34,7 +34,7 @@ A lamp is pressed once for every student whose number divides the lamp number. L
 1 to 10 this way, only lamps 1, 4 and 9 are pressed an odd number of times, so 3 lamps are ON.*/
 
 
-/*
+
 #include <stdio.h>
 
 int main()
@@ -67,4 +67,4 @@ int main()
     printf("%d\n", count);
    
     return 0;
-}*/
+}
