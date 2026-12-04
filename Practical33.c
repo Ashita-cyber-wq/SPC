@@ -16,7 +16,7 @@ Sample Output
 Explanation: 9+8+7+5 = 29, then 2+9 = 11, then 1+1 = 2.
   */
 
-/*
+
 #include <stdio.h>
 int sum=0;
     long long sumOfDigits(long long n){
@@ -34,4 +34,4 @@ long long n;
        printf("%lld %lld",sumOfDigits(n),digitalRoot(n));
     return 0;
 }
-*/
+
