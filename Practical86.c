@@ -22,7 +22,7 @@ Sample Output
 314.16
 */
 
-/*
+
 float getDiameter(float n) {
     return 2.0f * n;
 }
@@ -30,4 +30,4 @@ float getDiameter(float n) {
 float getArea(float n) {
     return 3.1416f * n * n;
 }
-*/
+
