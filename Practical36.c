@@ -14,7 +14,7 @@ Sample Output
 10 20 30
 */
 
-/*
+
 #include <stdio.h>
 int main()
 {
@@ -24,4 +24,4 @@ int a, b, c;
     }
     return 0;
 }
-*/
+
