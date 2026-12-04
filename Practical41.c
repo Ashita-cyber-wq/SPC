@@ -16,7 +16,7 @@ int main() {
     return 0;
 }*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int total_days;
@@ -31,4 +31,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
