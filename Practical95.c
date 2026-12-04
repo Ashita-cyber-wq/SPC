@@ -15,7 +15,7 @@ Sample Output:
 3
 */
 
-/*
+
 void numDigits(int n) {
     if (n == 0) {
         printf("1");
@@ -33,4 +33,4 @@ void numDigits(int n) {
     }
 
     printf("%d", count);
-}*/
+}
