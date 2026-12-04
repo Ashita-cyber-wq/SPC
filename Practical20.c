@@ -24,7 +24,7 @@ Digits: 4
 Spaces: 2
 */
 
-/*
+
 #include <stdio.h>
 #include<ctype.h>
 
@@ -56,4 +56,4 @@ char arr[200];
       printf("Spaces: %d\n",s);
    
     return 0;
-}*/
+}
