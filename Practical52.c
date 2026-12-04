@@ -15,7 +15,7 @@ Sample Output
 positive2
 */
 
-/*
+
 #include <stdio.h>
 
 int main() {
@@ -33,4 +33,4 @@ int main() {
 
     return 0;
 }
-*/
+
