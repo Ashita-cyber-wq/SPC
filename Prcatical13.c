@@ -62,7 +62,7 @@ Explanation:
 
 Students 1, 3 and 4 have 40 or more marks, so they pass. Students 2 and 5 have less than 40, so they fail. That gives 3 passed and 2 failed.*/
 
-/*
+
 #include <stdio.h>
 
 int main()
@@ -90,4 +90,4 @@ int main()
     printf("Failed = %d\n",failed);
    
     return 0;
-}*/
+}
