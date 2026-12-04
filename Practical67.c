@@ -20,7 +20,7 @@ Print a concentric number square containing 2N - 1 rows and 2N - 1 columns.
 Constraints
 1 ≤ N ≤ 9
   */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -48,4 +48,4 @@ int n;
     }
      
     return 0;
-}*/
+}
