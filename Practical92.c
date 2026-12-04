@@ -20,7 +20,7 @@ Sample Output
 0
 */
 
-/*
+
 int prime(int n) {
     if (n <= 1) {
         return 0;
@@ -31,4 +31,4 @@ int prime(int n) {
         }
     }
     return 1;
-}*/
+}
