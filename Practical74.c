@@ -16,7 +16,7 @@ Sample Output
 10
 */
 
-/*
+
 #include <stdio.h>
 
 int main() {
@@ -33,4 +33,4 @@ int main() {
     printf("%d\n%d\n", a, b);
 
     return 0;
-}*/
+}
