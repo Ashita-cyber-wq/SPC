@@ -37,7 +37,7 @@ AB
 ABCD
 12345
   */
-/*
+
 #include <stdio.h>
 
 int main()
@@ -57,7 +57,6 @@ int main()
         }
         printf("\n");
     }
-    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
+   
     return 0;
 }
-*/
