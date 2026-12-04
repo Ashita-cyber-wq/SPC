@@ -43,7 +43,7 @@ Explanation:
 
 Round 1: 9+8+7+5 = 29. Round 2: 2+9 = 11. Round 3: 1+1 = 2. The result 2 is a single digit, so the digital root is 2 after 3 rounds.*/
 
-/*
+
 #include <stdio.h>
 
 int main()
@@ -76,4 +76,4 @@ int main()
     
     return 0;
 }
-*/
+
