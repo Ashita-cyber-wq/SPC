@@ -1,6 +1,6 @@
 /*Write a program to print the following patterns: (a) Right triangle (b) Pyramid*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int rows = 5;
@@ -21,4 +21,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
