@@ -1,7 +1,7 @@
 /*
  Create a program using while loop to print the sum of first n natural numbers.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n, i = 1, sum = 0;
@@ -16,4 +16,4 @@ int main() {
 
     printf("Sum = %d\n", sum);
     return 0;
-}*/
+}
