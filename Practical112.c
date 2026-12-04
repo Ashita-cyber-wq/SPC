@@ -3,7 +3,7 @@
 2 4 6 8 10 12
 3 6 9 12 15 18
   */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     for (int i = 1; i <= 6; i++) {
@@ -13,4 +13,4 @@ int main() {
         printf("\n");
     }
     return 0;
-}*/
+}
