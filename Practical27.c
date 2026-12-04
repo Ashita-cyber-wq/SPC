@@ -22,7 +22,7 @@ Sample Output
 150
 30.00
 Explanation: 10+20+30+40+50 = 150 and 150/5 = 30.00.*/
-/*
+
 #include <stdio.h>
 
 int main()
@@ -42,4 +42,3 @@ int main()
  
     return 0;
 }
-*/
