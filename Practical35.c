@@ -14,10 +14,9 @@ int main() {
 }
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 int main()
 {
     printf("Have a good day.");
     return 0;
 }
-*/
