@@ -16,7 +16,7 @@ Sample Output
 10
   */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int a, b;
@@ -25,8 +25,7 @@ int main() {
         return 0;
     }
 
-    // Swap using arithmetic addition and subtraction
-    // For values 0 to 9999, (a + b) maxes out at 19998, safely inside a standard int
+    
     a = a + b;
     b = a - b;
     a = a - b;
@@ -34,4 +33,4 @@ int main() {
     printf("%d\n%d\n", a, b);
 
     return 0;
-}*/
+}
