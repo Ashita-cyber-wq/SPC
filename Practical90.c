@@ -18,7 +18,7 @@ Sample Output
 8
 */
 
-/*
+
 int power(int num, int pow) {
     if (pow < 0) {
         return -1;
@@ -32,4 +32,4 @@ int power(int num, int pow) {
         result *= num;
     }
     return result;
-}*/
+}
