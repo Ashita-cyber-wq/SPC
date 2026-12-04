@@ -14,7 +14,7 @@ Sample Output
 5
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -28,4 +28,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
