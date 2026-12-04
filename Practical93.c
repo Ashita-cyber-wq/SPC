@@ -1,21 +1,16 @@
-/*int prime(int n) {
-    if (n <= 1) {
-        return 0;
-    }
-    for (int i = 2; i * i <= n; i++) {
-        if (n % i == 0) {
-            return 0;
-        }
-    }
-    return 1;
-}
-*/
+/*Use recursion to add all numbers from 1 to 10:*/
+int sum(int k);
 
-/*
-void printOdds(int a, int b) {
-    for (int i = a; i <= b; i++) {
-        if (i % 2 != 0) {
-            printf("%d ", i);
-        }
-    }
+int main() {
+  int result = sum(10);
+  printf("%d", result);
+  return 0;
+}
+
+int sum(int k) {
+  if (k > 0) {
+    return k + sum(k - 1);
+  } else {
+    return 0;
+  }
 }
