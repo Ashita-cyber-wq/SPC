@@ -16,8 +16,10 @@ Sample Output
 
 20 10
   */
+#include<iostream>
+int main(){
 
-/*int max(float n1, int n2) {
+int max(float n1, int n2) {
     if (n1 > (float)n2) {
         return (int)n1;
     }
@@ -29,4 +31,4 @@ int min(float n1, int n2) {
         return (int)n1;
     }
     return n2;
-}*/
+}
