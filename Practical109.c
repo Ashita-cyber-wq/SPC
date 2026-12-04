@@ -1,5 +1,5 @@
 /* Implement a program to generate the Fibonacci series.*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n, t1 = 0, t2 = 1, next;
@@ -17,4 +17,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
