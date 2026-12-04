@@ -26,7 +26,7 @@ Sample Output 2
 
 3 2 1*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 int main()
 {int n;
  scanf("%d",&n);
@@ -35,4 +35,4 @@ int main()
      n--;
  }while(n>0);
     return 0;
-}*/
+}
