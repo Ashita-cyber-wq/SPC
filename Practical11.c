@@ -42,7 +42,7 @@ Explanation:
 
 Even numbers 2 + 4 + 6 + 8 + 10 = 30. Odd numbers 1 + 3 + 5 + 7 + 9 = 25.*/
 
-/*
+
 #include <stdio.h>
 
 int main()
@@ -62,4 +62,4 @@ printf("Even Sum = %lld\n",esum);
     printf("Odd Sum = %lld\n",osum);
     
     return 0;
-}*/
+}
