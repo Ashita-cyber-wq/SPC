@@ -25,9 +25,9 @@ Sample Output
 10
 */
 
-/*void table(int n, int m) {
+void table(int n, int m) {
     for (int i = 1; i <= m; i++) {
         printf("%d\n", n * i);
     }
 }
-*/
+
