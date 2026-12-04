@@ -41,7 +41,7 @@ Divisible by 2 and 5
 Explanation:
 
 40 % 2 is 0, so 40 is Even. 40 % 2 == 0 and 40 % 5 == 0 are both true, so it is divisible by 2 and 5. */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -52,4 +52,4 @@ int main()
         ? printf("Divisible by 2 and 5\n") 
         : printf("Not divisible by both\n");
     return 0;
-}*/
+}
