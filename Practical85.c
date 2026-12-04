@@ -19,7 +19,7 @@ Sample Output
 even
 */
 
-/*
+
 #include <stdio.h>
 
 void oddEven(int n) {
@@ -37,4 +37,3 @@ int main() {
     }
     return 0;
 }
-*/
