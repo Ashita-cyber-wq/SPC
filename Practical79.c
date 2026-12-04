@@ -20,7 +20,7 @@ Sample Output
 15
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -37,4 +37,4 @@ int main() {
 
     printf("%d\n", sum);
     return 0;
-}*/
+}
