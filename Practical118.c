@@ -1,6 +1,6 @@
 /*Practice while an array of integers is given, find all duplicates in the array.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int arr[7] = {1, 2, 3, 2, 4, 1, 5};
@@ -16,4 +16,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
