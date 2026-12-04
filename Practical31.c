@@ -27,7 +27,7 @@ With all numbers up to 10, only two triplets satisfy the condition: (3, 4, 5) be
 */
 
 
-/*
+
 #include <stdio.h>
 
 int main()
@@ -48,4 +48,4 @@ int n;
       printf("%d",count);  
     return 0;
 }
-*/
+
