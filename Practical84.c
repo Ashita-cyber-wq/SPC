@@ -13,7 +13,7 @@ Sample Output
 24
 */
 
-/*
+
 #include <stdio.h>
 
 void factorial(int n) {
@@ -32,5 +32,5 @@ int main() {
         factorial(n);
     }
     return 0;
-}*/
+}
 
