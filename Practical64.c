@@ -51,7 +51,7 @@ Max = 9
 Explanation:
 
 The numbers before 0 are 4, 9, -2 and 7. There are 4 of them, their sum is 18, and the largest is 9.*/
-/*
+
 #include <stdio.h>
 
 int main()
@@ -86,4 +86,4 @@ int main()
     }
     
     return 0;
-}*/
+}
